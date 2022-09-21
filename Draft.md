@@ -1,5 +1,5 @@
-#Crimson grounds (Unity)
-##Zatím jsme dva grafici a hledáme do týmu programátory :)
+## Crimson grounds (Unity)
+**Zatím jsme dva grafici a hledáme do týmu programátory :)**
 
 - Hra by byla 3D Rough-like z pohledu třeťí osoby 
 - Procedurálně generovaná mapa z předvyrobených částí
