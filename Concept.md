@@ -20,7 +20,7 @@ The player will be hunted by robotic enemies ...
 - Additional ability system
 - Currency and shop system
 - Enemy with AI (ground based enemies with navmesh, air based with tracking)
-- HUD && GUI
+- HUD & GUI
 - Skeletal animations
 - Save-Load
 
