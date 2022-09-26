@@ -6,12 +6,13 @@ Third person rough-like with advanced combat system.
 
 ## Theme
 Whole game is set in city with tall blocks buildings with a lot of neon elements.
-The player will be hunted by robotic enemies ...
+The player will be hunted by robotic enemies. Robots color will match each level color theme.
+(mrdni sem obrazky pico)
 
 ## Game-play
 - Playing as a girl in white suit.
 - Passing through levels, killing enemies and earning blood as a currency. 
-- Buying and upgrading weapons in the vendor.
+- Buying and upgrading weapons at the vendor.
 - Killing bosses in the end of each level and achieving new abilities.
 
 ## Features
